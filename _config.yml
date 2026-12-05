@@ -1,0 +1,8 @@
+title: Meetup and conference notes
+url: https://fdelbrayelle.github.io
+baseurl: /meetups
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default

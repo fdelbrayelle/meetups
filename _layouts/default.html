@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+{%- assign is_en = false -%}
+{%- if page.url contains '/en/' -%}{%- assign is_en = true -%}{%- endif -%}
+{%- assign alt_url = '' -%}
+{%- assign last_char = page.url | slice: -1 -%}
+{%- if last_char == '/' -%}
+  {%- if is_en -%}
+    {%- assign candidate = page.url | replace: '/en/', '/' -%}
+  {%- else -%}
+    {%- assign candidate = page.url | append: 'en/' -%}
+  {%- endif -%}
+  {%- for p in site.pages -%}
+    {%- if p.url == candidate -%}{%- assign alt_url = candidate -%}{%- endif -%}
+  {%- endfor -%}
+{%- endif -%}
+<html lang="{% if is_en %}en{% else %}fr{% endif %}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | default: site.title }}</title>
+  <script>
+    (function () {
+      var saved = null;
+      try { saved = localStorage.getItem('theme'); } catch (e) {}
+      var theme = saved || (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
+  </script>
+  <style>
+    :root { --bg:#ffffff; --fg:#1f2328; --muted:#59636e; --link:#0969da; --border:#d1d9e0; --code:#f6f8fa; --accent:#6f42c1; }
+    [data-theme="dark"] { --bg:#0d1117; --fg:#e6edf3; --muted:#9198a1; --link:#4493f8; --border:#3d444d; --code:#161b22; --accent:#ab7df8; }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; transition:background .2s,color .2s; }
+    header { position:sticky; top:0; z-index:10; background:var(--bg); border-bottom:1px solid var(--border); }
+    .bar { max-width:880px; margin:0 auto; padding:.6rem 1rem; display:flex; align-items:center; justify-content:space-between; gap:1rem; }
+    .brand { font-weight:600; color:var(--fg); text-decoration:none; }
+    .controls { display:flex; align-items:center; gap:.5rem; }
+    .lang { display:inline-flex; border:1px solid var(--border); border-radius:6px; overflow:hidden; }
+    .lang a, .lang span { padding:.25rem .65rem; font-size:.85rem; font-weight:600; text-decoration:none; color:var(--fg); }
+    .lang .active { background:var(--accent); color:#fff; }
+    .lang .disabled { color:var(--muted); opacity:.5; cursor:not-allowed; }
+    .lang a:hover { background:var(--code); }
+    #theme-toggle { border:1px solid var(--border); background:transparent; color:var(--fg); border-radius:6px; padding:.2rem .55rem; font-size:1rem; cursor:pointer; line-height:1.4; }
+    #theme-toggle:hover { background:var(--code); }
+    main { max-width:880px; margin:0 auto; padding:1.5rem 1rem 4rem; }
+    a { color:var(--link); }
+    h1,h2,h3 { line-height:1.25; }
+    h2 { border-bottom:1px solid var(--border); padding-bottom:.3rem; margin-top:2rem; }
+    img { max-width:100%; height:auto; }
+    pre, code { background:var(--code); border-radius:6px; font-size:.9em; }
+    code { padding:.15em .35em; }
+    pre { padding:1rem; overflow:auto; } pre code { padding:0; }
+    table { border-collapse:collapse; display:block; overflow:auto; } th,td { border:1px solid var(--border); padding:.4rem .7rem; }
+    blockquote { margin:0; padding:0 1rem; color:var(--muted); border-left:.25em solid var(--border); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="bar">
+      <a class="brand" href="{% if is_en %}{{ '/en/' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}">{{ site.title }}</a>
+      <div class="controls">
+        <div class="lang" role="group" aria-label="Language">
+          {%- if is_en -%}
+            {%- if alt_url != '' -%}<a href="{{ alt_url | relative_url }}" hreflang="fr" lang="fr">FR</a>{%- else -%}<span class="disabled" title="Not translated">FR</span>{%- endif -%}
+            <span class="active" aria-current="true">EN</span>
+          {%- else -%}
+            <span class="active" aria-current="true">FR</span>
+            {%- if alt_url != '' -%}<a href="{{ alt_url | relative_url }}" hreflang="en" lang="en">EN</a>{%- else -%}<span class="disabled" title="Pas de traduction">EN</span>{%- endif -%}
+          {%- endif -%}
+        </div>
+        <button id="theme-toggle" type="button" aria-label="{% if is_en %}Toggle dark / light mode{% else %}Basculer entre mode sombre / clair{% endif %}"></button>
+      </div>
+    </div>
+  </header>
+  <main>
+    {{ content }}
+  </main>
+  <script>
+    (function () {
+      var root = document.documentElement, btn = document.getElementById('theme-toggle');
+      function render() { btn.textContent = root.getAttribute('data-theme') === 'dark' ? '☀️' : '🌙'; }
+      btn.addEventListener('click', function () {
+        var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        root.setAttribute('data-theme', next);
+        try { localStorage.setItem('theme', next); } catch (e) {}
+        render();
+      });
+      render();
+    })();
+  </script>
+</body>
+</html>
