@@ -6,11 +6,61 @@ Cette page a pour vocation de partager et restituer mes notes prises lors de mee
 
 Vous pouvez également consulter mon [CV en ligne](https://francois-delbrayelle.fr).
 
+## 2026 - DevLille
+
+Le site de [DevLille](https://devlille.fr) contient le programme.
+
 ## 2026 - Data Days Lille
 
 L'évènement s'est tenu à Lille le 26 mars 2026. Le site des [Data Days Lille](https://days.data-lille.fr/2026/fr/programme/) contient le programme.
 
 - [Data Days Lille 2026](datadayslille2026/index.md)
+
+## 2025 - DevLille
+
+Le site de [DevLille](https://devlille.fr) contient le programme.
+
+## 2025 - Big Data London
+
+Le site de [Big Data London](https://bigdataldn.com) contient le programme.
+
+## 2024 - DevFest Lille
+
+Le site du [DevFest Lille](https://devfest.gdglille.org) contient le programme.
+
+## 2023 - Devoxx France
+
+Le site de [Devoxx France](https://www.devoxx.fr) contient le programme.
+
+## 2023 - DevFest Lille
+
+Le site du [DevFest Lille](https://devfest.gdglille.org) contient le programme.
+
+## 2023 - Malt Tech Days
+
+## 2022 - Sunny Tech
+
+Le site de [Sunny Tech](https://sunny-tech.io/schedule) contient le programme.
+
+## 2022 - Voxxed Days Luxembourg
+
+Le site de [Voxxed Days Luxembourg](https://cfp-voxxed-lux.yajug.org/2022/index.html) contient le programme.
+
+## 2022 - DevFest Lille
+
+Le site du [DevFest Lille](https://devfest.gdglille.org/agenda/index.html) contient le programme.
+
+## 2022 - Devoxx France
+
+Le site de [Devoxx France](https://www.devoxx.fr) contient le programme.
+
+## 2022 - Touraine Tech
+
+Le site de [Touraine Tech](https://touraine.tech/#schedule) contient le programme.
+
+## 2022 - Forum International de la Cybersécurité (FIC)
+
+Le site du [FIC](https://www.forum-fic.com) contient le programme.
 
 ## 2022 – Meetups
 
@@ -20,6 +70,14 @@ L'évènement s'est tenu à Lille le 26 mars 2026. Le site des [Data Days Lille]
 - 17/03/2022 - Meetup CTO -- Tech Rocks - Qu’est-ce que le DevX ? (Dimitri Baeli, Mathilde Lemée, Benjamin Brial et Philippe Ensarguet)
 - 08/03/2022 - DevOps Lille - Continuous Delivery et les environnements : Comment éviter l'enfer ?! (Philippe Morisseau)
 - 28/02/2022 - Lille Apache Kafka® Meetup by Confluent - Apache Kafka® 101 (Antonio Loma Daza)
+
+## 2021 - Cloud Nord
+
+Le site du [Cloud Nord](https://cloudnord.fr/programme2021) contient le programme.
+
+## 2021 - WebStories
+
+Le site de [WebStories](https://webstoriesconf.com) contient le programme.
 
 ## 2020 - Cloud Nord (Remote)
 
@@ -129,3 +187,11 @@ L'évènement s'est tenu au Kinepolis Lomme le 14 juin 2019. Le site du [DevFest
 - [Testcontainers pour de vrais tests d'intégration d'Elasticsearch](devfestlille2019/elastic.md) (David Pilato)
 - [Comment la GCP m'a permis de sauver ma prod chez Mamie](devfestlille2019/gcp.md) (Sylvain Nieuwlandt)
 - Keynote de fermeture sous la forme d'un Burger Quiz animé avec brio par [Jean-François Garreau](https://twitter.com/jefbinomed) !
+
+## 2018 - Forum International de la Cybersécurité (FIC)
+
+L'évènement s'est tenu au Lille Grand Palais sur 2 jours en janvier 2018. Le site du [FIC](https://www.forum-fic.com) contient le programme.
+
+## 2017 - DevFest Lille
+
+Le site du [DevFest Lille](https://devfest.gdglille.org) contient le programme.
