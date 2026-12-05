@@ -10,6 +10,8 @@ Vous pouvez également consulter mon [CV en ligne](https://francois-delbrayelle.
 
 Le site de [DevLille](https://devlille.fr) contient le programme.
 
+- 🎤 Talk : [Des super-pouvoirs pour vos workflows : créer un plugin Kestra 100 % généré par l'IA](https://devlille.fr/talk-page-136143e9-347b-4884-b21c-ef9cd6caab40/) ([vidéo](https://www.youtube.com/watch?v=ndfp1CH-nTM), [slides + démo](https://github.com/fdelbrayelle/workflow-superpowers))
+
 ## 2026 - Data Days Lille
 
 L'évènement s'est tenu à Lille le 26 mars 2026. Le site des [Data Days Lille](https://days.data-lille.fr/2026/fr/programme/) contient le programme.
@@ -38,25 +40,37 @@ Le site du [DevFest Lille](https://devfest.gdglille.org) contient le programme.
 
 ## 2023 - Malt Tech Days
 
+- 🎤 Talk : [RGPD pour les développeurs](https://github.com/fdelbrayelle/talk-gdpr-for-developers)
+
 ## 2022 - Sunny Tech
 
 Le site de [Sunny Tech](https://sunny-tech.io/schedule) contient le programme.
+
+- 🎤 Talk : [REST, gRPC, GraphQL, Webhooks : dans quelles situations ?](https://www.youtube.com/watch?v=EajuaPWdESo) ([slides + démo](https://github.com/fdelbrayelle/talk-rest-grpc-graphql-webhooks))
 
 ## 2022 - Voxxed Days Luxembourg
 
 Le site de [Voxxed Days Luxembourg](https://cfp-voxxed-lux.yajug.org/2022/index.html) contient le programme.
 
+- 🎤 Talk : [REST, gRPC, GraphQL, Webhooks : dans quelles situations ?](https://www.youtube.com/watch?v=xMTlq7PvPYU) ([slides + démo](https://github.com/fdelbrayelle/talk-rest-grpc-graphql-webhooks))
+
 ## 2022 - DevFest Lille
 
 Le site du [DevFest Lille](https://devfest.gdglille.org/agenda/index.html) contient le programme.
+
+- 🎤 Talk : [RGPD pour les développeurs](https://www.youtube.com/watch?v=wkbQ6Ec4qXY) ([slides + démo](https://github.com/fdelbrayelle/talk-gdpr-for-developers))
 
 ## 2022 - Devoxx France
 
 Le site de [Devoxx France](https://www.devoxx.fr) contient le programme.
 
+- 🎂 Les 10 ans de Devoxx France !
+
 ## 2022 - Touraine Tech
 
 Le site de [Touraine Tech](https://touraine.tech/#schedule) contient le programme.
+
+- 🎤 Talk : [REST, gRPC, GraphQL, Webhooks : dans quelles situations ?](https://www.youtube.com/watch?v=s5qRho_FIyc) ([slides + démo](https://github.com/fdelbrayelle/talk-rest-grpc-graphql-webhooks))
 
 ## 2022 - Forum International de la Cybersécurité (FIC)
 
